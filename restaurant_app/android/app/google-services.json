@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1077465555067",
+    "firebase_url": "https://fir-demo-40c5e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "fir-demo-40c5e",
+    "storage_bucket": "fir-demo-40c5e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1077465555067:android:48820f50259b8abcb982de",
+        "android_client_info": {
+          "package_name": "com.example.firebase_crud_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtS05gScj_v14wpgC1Be2sw1HhZNfj9v8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1077465555067:android:e53196d08a8a3383b982de",
+        "android_client_info": {
+          "package_name": "com.example.restaurant_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDtS05gScj_v14wpgC1Be2sw1HhZNfj9v8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
